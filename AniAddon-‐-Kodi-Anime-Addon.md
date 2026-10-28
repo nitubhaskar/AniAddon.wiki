@@ -1,5 +1,3 @@
-# 📺 AniAddon - Kodi Anime Addon
-
 Welcome to the wiki! **AniAddon** is an anime streaming addon for Kodi, designed for anime enthusiasts. 
 
 This is a fork from the [Goldenfreddy0703/Otaku](https://github.com/Goldenfreddy0703/Otaku) repository, which is a fork of the original Kaito addon made by **SwagOtaku**. All credit goes to the original owners who did the majority of the work. I am just adding and modifying features for my personal requirements.
